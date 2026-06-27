@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="floor" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#3a2a1f"/><stop offset="1" stop-color="#1a120c"/>
+    </linearGradient>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2a1d3f"/><stop offset="1" stop-color="#1a112a"/>
+    </linearGradient>
+    <radialGradient id="light" cx="0.5" cy="0.15" r="0.5">
+      <stop offset="0" stop-color="#7fdb9b" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#7fdb9b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#wall)"/>
+  <rect y="630" width="1600" height="270" fill="url(#floor)"/>
+  <rect width="1600" height="900" fill="url(#light)"/>
+  <text x="50%" y="60" text-anchor="middle" fill="#7fdb9b" font-family="serif" font-size="28" letter-spacing="6" opacity="0.6">GARDEN</text>
+  <text x="50%" y="850" text-anchor="middle" fill="#b9b0e0" font-family="sans-serif" font-size="14" opacity="0.5">(Placeholder — replace with a photoreal room render)</text>
+</svg>

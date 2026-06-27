@@ -1,0 +1,17 @@
+{
+  "name": "memory-palace",
+  "version": "0.1.0",
+  "description": "Unchanging Memory Palace - train your memory with the method of loci, AI mnemonics, and spaced repetition.",
+  "type": "module",
+  "scripts": {
+    "dev": "netlify dev",
+    "render-rooms": "node scripts/render-rooms.js",
+    "lint": "node --check public/app.js && node --check public/palace-config.js && node --check public/srs.js && node --check netlify/functions/save-progress.js && node --check netlify/functions/load-progress.js && node --check netlify/functions/generate-mnemonic.js && node --check netlify/functions/rooms-admin.js && node --check scripts/render-rooms.js"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^8.0.0"
+  },
+  "devDependencies": {
+    "netlify-cli": "^17.0.0"
+  }
+}
